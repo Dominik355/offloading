@@ -1,0 +1,9 @@
+[package]
+name = "offload"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+file_backed_alloc = { path = "../file-backed-alloc" }
+parking_lot = "0.12"
+rand = "0.9"

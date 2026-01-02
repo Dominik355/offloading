@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = [
+    "file-backed-alloc",
+    "offload", "offload-vec",
+    "offmap", "rkyv_type",
+]

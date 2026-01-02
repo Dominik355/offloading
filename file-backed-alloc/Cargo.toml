@@ -1,0 +1,9 @@
+[package]
+name = "file_backed_alloc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+memmap2 = "0.9"
+linked_list_allocator = "0.10"
+parking_lot = "0.12"

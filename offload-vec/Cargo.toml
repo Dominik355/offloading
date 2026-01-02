@@ -1,0 +1,12 @@
+[package]
+name = "offload-vec"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.9"
+rkyv_type = { path = "../rkyv_type" }
+rkyv = "0.8"
+
+tempfile = "3.24"
+memmap2 = "0.9"
